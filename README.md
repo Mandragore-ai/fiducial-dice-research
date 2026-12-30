@@ -1,6 +1,11 @@
 # Dés à fiducials capacitifs
 
-![Logo](assets/logo.svg)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mandragore/dessin-blanc.png">
+    <img src="assets/mandragore/dessin.png" width="320" alt="Dés à fiducials capacitifs">
+  </picture>
+</p>
 
 [Mandragore.ai](https://mandragore.ai) · Maitresinh@500nuancesdegeek.fr
 
